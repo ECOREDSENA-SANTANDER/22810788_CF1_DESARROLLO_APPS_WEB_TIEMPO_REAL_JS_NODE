@@ -600,10 +600,10 @@
         .tarjeta.tarjeta--gris.p-4.px-lg-5
           p.fw-bold Ejemplo
           p.mb-0 ❌ Incorrecto       
-          p.mb-0 #[span.ct4 const datos = () => {} ]
+          p.mb-0 #[span.ct4 const datos = () => {}; ]
           p #[span.ct4 function usuario() {}]
           p.mb-0 ✅ Correcto         
-          p.mb-0 #[span.ct4 const obtenerDatos = () => {} ] 
+          p.mb-0 #[span.ct4 const obtenerDatos = () => {}; ] 
           p #[span.ct4 function validarUsuario() {}]
 
     .row.align-items-center.titulo-icono.mb-4(data-aos='fade-right')
