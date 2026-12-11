@@ -189,7 +189,7 @@
             .row.justify-content-center.mb-4
               .col-7.col-md-8.col-lg-5
                 img(src='@/assets/curso/temas/t2/tarj1-1.svg', alt='')
-            h4.text-center Clases (sustantivos en PascalCase)
+            h4 Clases (sustantivos en PascalCase)
             p.mb-4 Las clases son las plantillas o entidades principales del sistema. Sus nombres siempre deben ser sustantivos y escribirse en PascalCase: la primera letra de cada palabra va en mayúscula, sin espacios.
             p.mb-1 ✅ Ejemplos correctos
             p.ct4.mb-0 GestorDeCalificaciones
@@ -200,7 +200,7 @@
             .row.justify-content-center.mb-4
               .col-7.col-md-8.col-lg-5
                 img(src='@/assets/curso/temas/t2/tarj1-2.svg', alt='')
-            h4.text-center Métodos (verbos en camelCase)
+            h4 Métodos (verbos en camelCase)
             p.mb-4 Los métodos son las acciones que los objetos pueden realizar. Sus nombres siempre deben comenzar con un verbo en infinitivo y usar camelCase: la primera letra de la primera palabra es minúscula, pero las primeras letras de las palabras siguientes van en mayúscula, simulando las jorobas de un camello.
             p.mb-1 ✅ Ejemplos correctos
             p.ct4.mb-0 calcularPromedio()
