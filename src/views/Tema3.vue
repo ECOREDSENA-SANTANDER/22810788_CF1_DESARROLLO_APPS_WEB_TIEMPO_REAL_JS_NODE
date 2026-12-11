@@ -152,25 +152,25 @@
         .row.justify-content-center.mb-3
           .col-8.col-lg-8.col-md-5
             img(src='@/assets/curso/temas/t3/tarj1-1.svg' alt='')
-        h4.text-center Popularidad (descargas semanales) 
+        h4 Popularidad (descargas semanales) 
         p.mb-0 Si una biblioteca tiene tres millones de descargas a la semana, está siendo utilizada y probada constantemente por miles de empresas. Si tiene diez descargas, es un riesgo no probado. ¿Cuántos equipos confían en esta herramienta?
       .tarjeta.bg3.p-4
         .row.justify-content-center.mb-3
           .col-8.col-lg-9.col-md-5
             img(src='@/assets/curso/temas/t3/tarj1-2.svg' alt='')
-        h4.text-center.px-lg-4 Estabilidad (#[em issues] en GitHub)
+        h4.px-lg-4 Estabilidad (#[em issues] en GitHub)
         p.mb-0 Al revisar el repositorio público del código, ¿cuántos problemas han reportado otros usuarios? Y más importante: ¿los creadores los están resolviendo activamente? Un repositorio con cientos de #[em issues] sin respuesta es una señal de alerta.
       .tarjeta.bg3.p-4
         .row.justify-content-center.mb-3
           .col-8.col-lg-8.col-md-4
             img.px-lg-1(src='@/assets/curso/temas/t3/tarj1-3.svg' alt='')
-        h4.text-center Mantenimiento (fecha del último #[em commit]) 
+        h4 Mantenimiento (fecha del último #[em commit]) 
         p.mb-0 La tecnología web evoluciona a diario. Si la última actualización del paquete fue hace dos años, se considera una biblioteca abandonada (#[em abandonware]) y representa un riesgo crítico de seguridad cibernética.
       .tarjeta.bg3.p-4
         .row.justify-content-center.mb-3
           .col-8.col-lg-8.col-md-4
             img(src='@/assets/curso/temas/t3/tarj1-4.svg' alt='')
-        h4.text-center Licenciamiento legal
+        h4 Licenciamiento legal
         p.mb-0 Es un error creer que todo el código abierto es de uso libre sin restricciones. Se debe distinguir entre licencias permisivas (como la licencia MIT) y licencias estrictas (como GPL, que obligan a abrir el código fuente derivado). Ignorar esto expone a futuros empleadores a demandas legales.
 
     p.mb-5 Depender de una biblioteca abandonada o de dudosa procedencia no solo genera incompatibilidades futuras, sino que representa un riesgo crítico de seguridad. Las vulnerabilidades no parcheadas en dependencias de terceros son una de las principales puertas de entrada para ataques informáticos modernos conocidos como ataques a la cadena de suministro.
