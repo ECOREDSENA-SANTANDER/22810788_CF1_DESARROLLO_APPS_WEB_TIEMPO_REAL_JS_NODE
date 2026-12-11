@@ -170,7 +170,7 @@
         .row.justify-content-center.mb-3
           .col-8.col-lg-9.col-md-4
             img.px-lg-1(src='@/assets/curso/temas/t3/tarj1-4.svg' alt='')
-        h4 Licenciamiento legal
+        h4 Licenciamiento #[br] legal
         p.mb-0 Es un error creer que todo el código abierto es de uso libre sin restricciones. Se debe distinguir entre licencias permisivas (como la licencia MIT) y licencias estrictas (como GPL, que obligan a abrir el código fuente derivado). Ignorar esto expone a futuros empleadores a demandas legales.
 
     p.mb-5 Depender de una biblioteca abandonada o de dudosa procedencia no solo genera incompatibilidades futuras, sino que representa un riesgo crítico de seguridad. Las vulnerabilidades no parcheadas en dependencias de terceros son una de las principales puertas de entrada para ataques informáticos modernos conocidos como ataques a la cadena de suministro.
