@@ -148,28 +148,28 @@
         h3.mb-0.titulo-icono-text.py-2.ps-md-3 Criterios de selección profesional
 
     SlyderF.mb-4(columnas="col-lg-6 col-xl-4" data-aos="fade")
-      .tarjeta.bg3.p-4
+      .tarjeta.bg3.p-4.px-lg-5
         .row.justify-content-center.mb-3
-          .col-8.col-lg-8.col-md-5
+          .col-8.col-lg-9.col-md-5
             img(src='@/assets/curso/temas/t3/tarj1-1.svg' alt='')
         h4 Popularidad (descargas semanales) 
         p.mb-0 Si una biblioteca tiene tres millones de descargas a la semana, está siendo utilizada y probada constantemente por miles de empresas. Si tiene diez descargas, es un riesgo no probado. ¿Cuántos equipos confían en esta herramienta?
-      .tarjeta.bg3.p-4
+      .tarjeta.bg3.p-4.px-lg-5
         .row.justify-content-center.mb-3
-          .col-8.col-lg-9.col-md-5
+          .col-8.col-lg-10.col-md-5
             img(src='@/assets/curso/temas/t3/tarj1-2.svg' alt='')
-        h4.px-lg-4 Estabilidad (#[em issues] en GitHub)
+        h4 Estabilidad (#[em issues] en GitHub)
         p.mb-0 Al revisar el repositorio público del código, ¿cuántos problemas han reportado otros usuarios? Y más importante: ¿los creadores los están resolviendo activamente? Un repositorio con cientos de #[em issues] sin respuesta es una señal de alerta.
-      .tarjeta.bg3.p-4
+      .tarjeta.bg3.p-4.px-lg-5
         .row.justify-content-center.mb-3
-          .col-8.col-lg-8.col-md-4
+          .col-8.col-lg-9.col-md-4
             img.px-lg-1(src='@/assets/curso/temas/t3/tarj1-3.svg' alt='')
         h4 Mantenimiento (fecha del último #[em commit]) 
         p.mb-0 La tecnología web evoluciona a diario. Si la última actualización del paquete fue hace dos años, se considera una biblioteca abandonada (#[em abandonware]) y representa un riesgo crítico de seguridad cibernética.
-      .tarjeta.bg3.p-4
+      .tarjeta.bg3.p-4.px-lg-5
         .row.justify-content-center.mb-3
-          .col-8.col-lg-8.col-md-4
-            img(src='@/assets/curso/temas/t3/tarj1-4.svg' alt='')
+          .col-8.col-lg-9.col-md-4
+            img.px-lg-1(src='@/assets/curso/temas/t3/tarj1-4.svg' alt='')
         h4 Licenciamiento legal
         p.mb-0 Es un error creer que todo el código abierto es de uso libre sin restricciones. Se debe distinguir entre licencias permisivas (como la licencia MIT) y licencias estrictas (como GPL, que obligan a abrir el código fuente derivado). Ignorar esto expone a futuros empleadores a demandas legales.
 
